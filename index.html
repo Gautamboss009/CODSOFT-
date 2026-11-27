@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaya Foundation | Feeding the Hungry, Spreading Hope</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">Jaya<span>Foundation</span></div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#impact">Our Impact</a>
+            <a href="#donate">Donate</a>
+            <a href="#mission">How It Works</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn-donate-nav" onclick="openDonateModal(500)">❤️ Donate Now</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="badge">🤝 100% Non-Profit Food Charity Initiative</div>
+            <h1>Your Small Contribution Can <span>End Someone's Hunger</span></h1>
+            <p>At <strong>Jaya Foundation</strong>, our mission is simple: ensure no underprivileged person goes to sleep hungry. Every rupee you donate goes directly toward preparing and serving fresh, nutritious meals to those in need.</p>
+            
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="openDonateModal(250)">🍲 Donate a Meal Now</button>
+                <a href="#mission" class="btn-secondary">See How It Works</a>
+            </div>
+
+            <!-- Live Fundraising Progress Bar -->
+            <div class="campaign-box">
+                <div class="campaign-info">
+                    <span>🎯 Today's Goal: <strong>Feed 500 People</strong></span>
+                    <span><strong>380 / 500</strong> Meals Funded</span>
+                </div>
+                <div class="progress-bg">
+                    <div class="progress-fill" style="width: 76%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats Section -->
+    <section id="impact" class="stats-section">
+        <div class="stat-card">
+            <h2>12,500+</h2>
+            <p>Nutritious Meals Served</p>
+        </div>
+        <div class="stat-card">
+            <h2>1,800+</h2>
+            <p>Kind-Hearted Donors</p>
+        </div>
+        <div class="stat-card">
+            <h2>100%</h2>
+            <p>Direct Food Transparency</p>
+        </div>
+        <div class="stat-card">
+            <h2>365 Days</h2>
+            <p>Uninterrupted Food Drives</p>
+        </div>
+    </section>
+
+    <!-- Quick Donation Section -->
+    <section id="donate" class="donate-section">
+        <div class="section-header">
+            <h2>Choose How You Want To <span>Help Today</span></h2>
+            <p>Even a small donation of ₹50 can provide a warm, wholesome meal to someone in need.</p>
+        </div>
+
+        <div class="donate-grid">
+            <div class="donate-card">
+                <div class="meal-icon">🍛</div>
+                <h3>Feed 1 Person</h3>
+                <div class="amount">₹50</div>
+                <p>Provides one fresh, hygienic, and filling meal to a homeless individual.</p>
+                <button class="btn-outline" onclick="openDonateModal(50)">Donate ₹50</button>
+            </div>
+
+            <div class="donate-card featured">
+                <div class="popular-tag">MOST IMPACTFUL</div>
+                <div class="meal-icon">🍲</div>
+                <h3>Feed a Family of 5</h3>
+                <div class="amount">₹250</div>
+                <p>Covers complete freshly cooked meals and clean drinking water for an entire family.</p>
+                <button class="btn-primary full-btn" onclick="openDonateModal(250)">Donate ₹250</button>
+            </div>
+
+            <div class="donate-card">
+                <div class="meal-icon">🍱</div>
+                <h3>Sponsor 20 Meals</h3>
+                <div class="amount">₹1,000</div>
+                <p>Celebrate your birthday or special occasion by feeding 20 underprivileged people.</p>
+                <button class="btn-outline" onclick="openDonateModal(1000)">Donate ₹1,000</button>
+            </div>
+        </div>
+
+        <!-- Custom Amount Box -->
+        <div class="custom-donate-bar">
+            <input type="number" id="customAmountInput" placeholder="Enter custom amount in ₹ (e.g., 100, 500)..." min="10">
+            <button class="btn-primary" onclick="donateCustom()">Proceed to Donate →</button>
+        </div>
+    </section>
+
+    <!-- How It Works / Mission Section -->
+    <section id="mission" class="mission-section">
+        <div class="section-header">
+            <h2>Where Does Your <span>Donation Go?</span></h2>
+            <p>Jaya Foundation operates with complete honesty, care, and transparency.</p>
+        </div>
+
+        <div class="steps-grid">
+            <div class="step-box">
+                <span class="step-badge">1</span>
+                <h3>You Donate Online</h3>
+                <p>Contribute any amount effortlessly via UPI, QR Code, or Debit/Credit Card.</p>
+            </div>
+            <div class="step-box">
+                <span class="step-badge">2</span>
+                <h3>Fresh Food Is Prepared</h3>
+                <p>Our community kitchen prepares warm, healthy meals following strict hygiene standards.</p>
+            </div>
+            <div class="step-box">
+                <span class="step-badge">3</span>
+                <h3>Served With Dignity</h3>
+                <p>Volunteers distribute food packets directly to street dwellers, elderly, and needy children.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div  class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">Jaya<span>Foundation</span></div>
+                <p>A dedicated social initiative working to eradicate hunger and uplift underprivileged communities. Together, we can build a hunger-free tomorrow.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Get In Touch</h4>
+                <p>📍  Mundara (306705), Rajasthan, India</p>
+                <p>📧 support@jayafoundation.org</p>
+                <p>📞 +91 94685 76025</p>
+            </div>
+            </div>
+            <div class="footer-bottom">
+            <p>© 2026 Jaya Foundation. All Rights Reserved. | Built with ❤️ for Humanity</p>
+        </div>
+            
+    </footer>
+            
+    
+
+
+    <!-- Donation Payment Popup Modal -->
+    <div id="donateModal" class="modal-overlay">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeDonateModal()">&times;</span>
+            <h2>❤️ Jaya Foundation</h2>
+            <p class="modal-subtitle">Thank you for helping us feed those in need</p>
+            
+            <form onsubmit="confirmDonation(event)">
+                <div class="selected-amount-box">
+                    Donation Amount: <strong id="modalAmountDisplay">₹250</strong>
+                </div>
+
+                <!-- Quick Preset Chips inside Modal -->
+                <div class="preset-chips">
+                    <button type="button" onclick="setModalAmount(50)">₹50</button>
+                    <button type="button" onclick="setModalAmount(100)">₹100</button>
+                    <button type="button" onclick="setModalAmount(250)">₹250</button>
+                    <button type="button" onclick="setModalAmount(500)">₹500</button>
+                </div>
+
+                <input type="text" id="donorName" placeholder="Your Full Name" required>
+                <input type="email" placeholder="Email Address (For Donation Receipt)" required>
+                <input type="tel" placeholder="Mobile Number (Optional)">
+                
+                <div class="payment-methods">
+                    <label><input type="radio" name="pay" checked> UPI / PhonePe / GPay</label>
+                    <label><input type="radio" name="pay"> Debit / Credit Card</label>
+                </div>
+
+                <button type="submit" class="btn-primary full-btn">Confirm & Complete Donation</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('donateModal');
+        const amountDisplay = document.getElementById('modalAmountDisplay');
+
+        function openDonateModal(amount) {
+            amountDisplay.innerText = '₹' + amount;
+            modal.style.display = 'flex';
+        }
+
+        function setModalAmount(amount) {
+            amountDisplay.innerText = '₹' + amount;
+        }
+
+        function donateCustom() {
+            const val = document.getElementById('customAmountInput').value;
+            if (val && val >= 10) {
+                openDonateModal(val);
+            } else {
+                alert('Please enter an amount of at least ₹10.');
+            }
+        }
+
+        function closeDonateModal() {
+            modal.style.display = 'none';
+        }
+
+        function confirmDonation(e) {
+            e.preventDefault();
+            const name = document.getElementById('donorName').value;
+            const amt = amountDisplay.innerText;
+            alert('Thank you, ' + name + '! Your generous donation of ' + amt + ' to Jaya Foundation has been received.');
+            closeDonateModal();
+        }
+
+        window.onclick = function(e) {
+            if (e.target === modal) closeDonateModal();
+        }
+    </script>
+
+</body>
+</html>
